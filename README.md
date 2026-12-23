@@ -2,9 +2,9 @@
 
 ![Catálogo de Filmes](public/thumbnail.png)
 
-Catálogo de filmes com página de detalhes, comentários e planos. Nasceu na disciplina de Desenvolvimento Web Avançado da faculdade e foi renovado com React 19 e Vite.
+Catálogo de filmes feito em React, com página de detalhes, comentários e planos. Nasceu na disciplina de Desenvolvimento Web Avançado da faculdade.
 
-**[Abrir o site](https://andrey-sales.github.io/moviesReact/)**
+**[Abrir o site](https://andrey-sales.github.io/catalogo-de-filmes/)**
 
 ## Como rodar
 
