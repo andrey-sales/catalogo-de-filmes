@@ -1,5 +1,4 @@
-import React from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams } from 'react-router';
 import Title from './../components/Title/index';
 import MovieDescription from '../components/movie_description';
 import Comments from './../components/Comments/index';
@@ -39,10 +38,11 @@ const filmes = [{
 
 function Detalhes() {
     const { filme } = useParams();
-    const filmeEscolhido = filmes.filter(function(f){
-        return  f.nome === filme
-        
-});
+    const filmeEscolhido = filmes.find((f) => f.nome === filme);
+
+    if (!filmeEscolhido) {
+        return <Title title="Filme não encontrado!" text="" />;
+    }
 
 
     return (
@@ -54,12 +54,12 @@ function Detalhes() {
 
             <div className="container text-center">
                 <MovieDescription
-                     movie={filmeEscolhido[0]} />     
+                     movie={filmeEscolhido} />     
             </div>
 
             <div className="container text-center">
                 <Comments
-                     filme={filmeEscolhido[0].nome} />     
+                     filme={filmeEscolhido.nome} />     
             </div>
 
 

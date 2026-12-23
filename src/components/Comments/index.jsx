@@ -51,11 +51,11 @@ export default function Comments({ filme }) {
             <h4 className="title-comments">Comentarios:</h4>
             <br></br>
             {comentariosFilme[0].comenatarios.map((comment, i) => (
-                <div className="row">
-                    <div className="col-md-3" key={i.toString()}>
+                <div className="row" key={i}>
+                    <div className="col-md-3">
                         <p>{comment.usuario}</p>
                     </div>
-                    <div className="col-md-9" key={i.toString()}>
+                    <div className="col-md-9">
                     <p>{comment.comentario}</p>
                         
                     </div>
