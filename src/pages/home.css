@@ -1,0 +1,25 @@
+.home {
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.home-title {
+    margin-bottom: 8px;
+    font-size: clamp(2.25rem, 4vw, 3.25rem);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.home-subtitle {
+    margin-bottom: 32px;
+    color: #b4bcc4;
+    font-size: 1.25rem;
+    text-align: left;
+}
+
+@media (max-width: 991.98px) {
+    .home {
+        padding-top: 24px;
+    }
+}

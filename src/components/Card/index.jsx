@@ -34,40 +34,32 @@ const filmes = [{
 }
 ]
 
-function Assitido({ javisto }) {
-  if (javisto) {
-    return <p>Assistido ✔</p>;
-  }
-  return <p className="item">Não assistido</p>;
-}
-
 export default function Card() {
   return (
-    <div className="container text-center">
-      <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4 justify-content-center">
-        {filmes.map((filme, i) => (
-          <div className="col" key={i}>
-            <div className="card h-100">
-              <img src={import.meta.env.BASE_URL + 'assets/images/' + filme.foto} alt={filme.nome} className="card-img-top" height={600}/>
-              <div className="card-body">
-                <h5 className="card-title">{filme.nome} ({filme.ano}) </h5>
-                <br></br>
-                <p className="p-card">{"Genero: " + filme.genero}</p>
-                <p className="p-card">{"Ano: " + filme.ano}</p>
-                
-                
-                <Assitido javisto={filme.assistido} />
-                <Link to={`/detalhes/${filme.nome}`}>
-                  <div className="btn btn-primary">
-                    Detalhes
-                  </div>
-                </Link>
-              </div>
-            </div>
-
+    <ul className="movie-grid">
+      {filmes.map((filme) => (
+        <li className="movie-card" key={filme.nome}>
+          <img
+            className="movie-poster"
+            src={import.meta.env.BASE_URL + 'assets/images/' + filme.foto}
+            alt={filme.nome}
+          />
+          <div className="movie-info">
+            <h2 className="movie-title">{filme.nome}</h2>
+            <p className="movie-meta">{filme.ano} · {filme.genero} · {filme.duracao}</p>
+            <p className={filme.assistido ? 'movie-status watched' : 'movie-status'}>
+              {filme.assistido ? 'Assistido ✔' : 'Não assistido'}
+            </p>
+            <Link
+              className="btn btn-primary movie-link"
+              to={`/detalhes/${filme.nome}`}
+              aria-label={`Detalhes de ${filme.nome}`}
+            >
+              Detalhes
+            </Link>
           </div>
-        ))}
-      </div>
-    </div>
+        </li>
+      ))}
+    </ul>
   )
 }
