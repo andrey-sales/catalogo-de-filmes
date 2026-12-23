@@ -1,4 +1,5 @@
 import "./card.css";
+import { Link } from 'react-router';
 
 
 const filmes = [{
@@ -43,11 +44,11 @@ function Assitido({ javisto }) {
 export default function Card() {
   return (
     <div className="container text-center">
-      <div className="row">
+      <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4 justify-content-center">
         {filmes.map((filme, i) => (
           <div className="col" key={i}>
-            <div className="card">
-              <img src={'/assets/images/' + filme.foto} alt={filme.nome} className="card-img-top" height={600}/>
+            <div className="card h-100">
+              <img src={import.meta.env.BASE_URL + 'assets/images/' + filme.foto} alt={filme.nome} className="card-img-top" height={600}/>
               <div className="card-body">
                 <h5 className="card-title">{filme.nome} ({filme.ano}) </h5>
                 <br></br>
@@ -56,11 +57,11 @@ export default function Card() {
                 
                 
                 <Assitido javisto={filme.assistido} />
-                <a href={`/detalhes/${filme.nome}`} >
+                <Link to={`/detalhes/${filme.nome}`}>
                   <div className="btn btn-primary">
                     Detalhes
                   </div>
-                </a>
+                </Link>
               </div>
             </div>
 

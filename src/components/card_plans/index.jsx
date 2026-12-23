@@ -37,7 +37,7 @@ function Detalhes({planoDetalhes}) {
   return <ul className="element-description">
               <li>{"Qualidade: " + planoDetalhes.qualidade}</li>
 	            <li>{"Resolução: " + planoDetalhes.resolucao}</li>
-	            <li>{"Plataformas: " + planoDetalhes.qualidade}</li>
+	            <li>{"Plataformas: " + planoDetalhes.plataformas}</li>
 	            <li>{"Downloads: " + planoDetalhes.downloads}</li>
          </ul>
 
@@ -46,11 +46,11 @@ function Detalhes({planoDetalhes}) {
 export default function CardPlans() {
   return (
     <div className="container text-center">
-      <div className="row">
+      <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4 justify-content-center">
         { planos.map((plano, i) => (
           <div className="col" key={i}>
 
-            <div className="plans-border">
+            <div className="plans-border h-100">
             <h5 className="title-plan">{plano.nome}</h5>
             <br></br>
             <p>{"Preço: R$ " + plano.preço}</p>

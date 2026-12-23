@@ -1,10 +1,11 @@
 .flex-parent-element {
     display: inline-flex;
+    flex-wrap: wrap;
     justify-content: center;
 }
 
 .flex-child-element {
-    flex: 1;
+    flex: 1 1 280px;
     justify-content: center;
     margin: 10px;
 }
@@ -25,5 +26,11 @@ p {
 }
 
 .logo {
-    margin-left: 5%;
+    margin-left: 0;
+}
+
+
+.flex-child-element img {
+    max-width: 100%;
+    object-fit: cover;
 }
