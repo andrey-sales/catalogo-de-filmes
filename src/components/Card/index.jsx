@@ -1,4 +1,5 @@
 import "./card.css";
+import { Link } from 'react-router';
 
 
 const filmes = [{
@@ -47,7 +48,7 @@ export default function Card() {
         {filmes.map((filme, i) => (
           <div className="col" key={i}>
             <div className="card h-100">
-              <img src={'/assets/images/' + filme.foto} alt={filme.nome} className="card-img-top" height={600}/>
+              <img src={import.meta.env.BASE_URL + 'assets/images/' + filme.foto} alt={filme.nome} className="card-img-top" height={600}/>
               <div className="card-body">
                 <h5 className="card-title">{filme.nome} ({filme.ano}) </h5>
                 <br></br>
@@ -56,11 +57,11 @@ export default function Card() {
                 
                 
                 <Assitido javisto={filme.assistido} />
-                <a href={`/detalhes/${filme.nome}`} >
+                <Link to={`/detalhes/${filme.nome}`}>
                   <div className="btn btn-primary">
                     Detalhes
                   </div>
-                </a>
+                </Link>
               </div>
             </div>
 

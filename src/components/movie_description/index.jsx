@@ -19,7 +19,7 @@ export default function MovieDescription({movie}) {
 
             <div className="flex-child-element"> 
                 <div> 
-                    <img src={"/assets/images/" + movie.foto} alt="Logo filme" width={380} height={600}></img>
+                    <img src={import.meta.env.BASE_URL + "assets/images/" + movie.foto} alt="Logo filme" width={380} height={600}></img>
                 </div>
             </div>
 

@@ -19,7 +19,7 @@ export default function About() {
             
             <div className="flex-child-element"> 
                 <div> 
-                    <img className="logo" src="/assets/images/preview.png" alt="Logo Netflix" width={400} height={400} ></img>
+                    <img className="logo" src={import.meta.env.BASE_URL + 'assets/images/preview.png'} alt="Logo Netflix" width={400} height={400} ></img>
                 </div>
             </div>
             

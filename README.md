@@ -1,14 +1,42 @@
-# Desenvolvimento Web Avançado
+# Catálogo de Filmes
 
-Desenvolvimento de tela de Layout utilizando React. 
+![Catálogo de Filmes](public/thumbnail.png)
 
-A Mary disse: não deixem pra fazer no dia da aula...
+Catálogo de filmes com página de detalhes, comentários e planos. Nasceu na disciplina de Desenvolvimento Web Avançado da faculdade e foi renovado com React 19 e Vite.
 
-eu: acho que da pra terminar uma madrugada antes da aula :D
+**[Abrir o site](https://andrey-sales.github.io/moviesReact/)**
 
+## Como rodar
 
-Parte do Layout eu utilizei bootstrap e na outra parte utilizei o css para ir fazendo o layout dos componentes.
+Requer Node 22.22 ou superior.
 
+```bash
+npm install
+npm start
+```
 
+Abra http://localhost:3000.
 
-![1f1751fb7e16c04f74646c3a9e0a78d1](https://user-images.githubusercontent.com/49326591/229022887-49983358-bbe0-460b-9b11-84075d27c8ec.gif)
+## Páginas
+
+- `/`: catálogo de filmes
+- `/detalhes/:filme`: sinopse, nota e comentários
+- `/planos`: planos disponíveis
+- `/sobre/:name`: sobre a Netflix
+
+Os dados são fixos no código, e os botões de login, cadastro e compra são apenas ilustrativos.
+
+## Testes
+
+```bash
+npm test
+npm run lint
+```
+
+## Publicação
+
+Cada push na `main` testa o projeto e publica o site no GitHub Pages.
+
+## Aviso
+
+Projeto de estudo, sem vínculo com a Netflix. Pôsteres e marcas pertencem aos seus respectivos donos.
